@@ -309,7 +309,7 @@ jobs:
       - name: Build debug APKs
         if: ${{ !startsWith(github.ref, 'refs/tags/v') }}
         run: >-
-          ./gradlew assembleDebug
+          ./gradlew assembleDebug --stacktrace
           -Dorg.gradle.java.home="$JAVA_HOME"
           -Dorg.gradle.jvmargs="-Xmx3072m -Dfile.encoding=UTF-8 -Djava.net.preferIPv4Stack=true"
 
